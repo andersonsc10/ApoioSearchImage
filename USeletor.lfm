@@ -1,0 +1,47 @@
+object FrmSeletor: TFrmSeletor
+  Left = 634
+  Height = 402
+  Top = 341
+  Width = 209
+  BorderIcons = [biSystemMenu]
+  BorderStyle = bsSingle
+  Caption = 'Seletor de Imagens'
+  ClientHeight = 402
+  ClientWidth = 209
+  Color = clWhite
+  Font.Color = clWindowText
+  Font.Height = -11
+  Font.Name = 'Tahoma'
+  Position = poScreenCenter
+  LCLVersion = '4.2.0.0'
+  OnMouseWheelDown = FormMouseWheelDown
+  OnMouseWheelUp = FormMouseWheelUp
+  OnShow = FormShow
+  object ScrollBox1: TScrollBox
+    Cursor = crHandPoint
+    Left = 0
+    Height = 402
+    Top = 0
+    Width = 209
+    HorzScrollBar.Page = 1
+    HorzScrollBar.Visible = False
+    VertScrollBar.Page = 65
+    Align = alClient
+    BorderStyle = bsNone
+    ClientHeight = 402
+    ClientWidth = 209
+    Color = clWhite
+    ParentBackground = False
+    ParentColor = False
+    TabOrder = 0
+    object Shape1: TShape
+      Cursor = crHandPoint
+      Left = 0
+      Height = 402
+      Top = 0
+      Width = 209
+      Align = alClient
+      Pen.Color = clWhite
+    end
+  end
+end

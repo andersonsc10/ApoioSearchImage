@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CONFIG>
+  <Package Version="5">
+    <Name Value="ApoioSearchImagePkg"/>
+    <Type Value="RunAndDesignTime"/>
+    <AddToProjectUsesSection Value="True"/>
+    <CompilerOptions>
+      <Version Value="11"/>
+      <SearchPaths>
+        <UnitOutputDirectory Value="lib/$(TargetCPU)-$(TargetOS)"/>
+      </SearchPaths>
+      <Parsing>
+        <SyntaxOptions>
+          <UseAnsiStrings Value="False"/>
+        </SyntaxOptions>
+      </Parsing>
+    </CompilerOptions>
+    <UsageOptions>
+      <UnitPath Value="$(PkgOutDir)"/>
+    </UsageOptions>
+    <Description Value="Componente para manipulação de imagens"/>
+    <License Value="LGPL"/>
+    <Files Count="3">
+      <Item1>
+        <Filename Value="ApoioSearchImage.pas"/>
+        <HasRegisterProc Value="True"/>
+        <UnitName Value="ApoioSearchImage"/>
+      </Item1>
+      <Item2>
+        <Filename Value="Frm_StatusX.pas"/>
+        <UnitName Value="Frm_StatusX"/>
+      </Item2>
+      <Item3>
+        <Filename Value="USeletor.pas"/>
+        <UnitName Value="USeletor"/>
+      </Item3>
+    </Files>
+    <CompatibilityMode Value="True"/>
+    <RequiredPkgs Count="2">
+      <Item1>
+        <PackageName Value="LCLBase"/>
+      </Item1>
+      <Item2>
+        <PackageName Value="LCL"/>
+      </Item2>
+    </RequiredPkgs>
+    <PublishOptions>
+      <Version Value="2"/>
+    </PublishOptions>
+  </Package>
+</CONFIG>

@@ -1,0 +1,43 @@
+object Form1: TForm1
+  Left = 709
+  Height = 493
+  Top = 226
+  Width = 541
+  Caption = 'Form1'
+  ClientHeight = 493
+  ClientWidth = 541
+  LCLVersion = '4.2.0.0'
+  object Button1: TButton
+    Left = 100
+    Height = 25
+    Top = 146
+    Width = 75
+    Caption = 'Button1'
+    TabOrder = 0
+    OnClick = Button1Click
+  end
+  object Edit1: TEdit
+    Left = 100
+    Height = 28
+    Top = 104
+    Width = 80
+    TabOrder = 1
+    Text = 'Edit1'
+  end
+  object Image1: TImage
+    Left = 106
+    Height = 256
+    Top = 216
+    Width = 298
+    Center = True
+    Stretch = True
+  end
+  object ApoioSearchImage1: TApoioSearchImage
+    ConsultarNaCosmos = False
+    HabilitaSeletor = True
+    TipoImagem = 'jpg'
+    MostrarBarraStatus = True
+    Left = 191
+    Top = 46
+  end
+end
